@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Motos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Motos</h1>
+        <form id="motoForm">
+            <label for="modelo">Modelo:</label>
+            <input type="text" id="modelo" name="modelo" required>
+
+            <label for="parcela">Parcela:</label>
+            <input type="number" id="parcela" name="parcela" required>
+
+            <label for="valor_mensal">Valor Mensal:</label>
+            <input type="number" step="0.01" id="valor_mensal" name="valor_mensal" required>
+
+            <label for="valor_carta_credito">Valor da Carta de Crédito:</label>
+            <input type="number" step="0.01" id="valor_carta_credito" name="valor_carta_credito">
+
+            <label for="nome_arquivo">Nome do Arquivo:</label>
+            <input type="text" id="nome_arquivo" name="nome_arquivo" required>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+        <p id="mensagem"></p>
+    </div>
+    <script src="supabase-client.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
